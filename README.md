@@ -1,31 +1,92 @@
 
-<h1 align="center">Hi 👋, I'm Mohamed Sufyaan</h1>
-<h3 align="center">AI & Data Science Student | Software Developer</h3>
+<!-- HEADER -->
+<div align="center">
 
-<p align="center">
-  Passionate about Python, AI, Machine Learning and building useful applications.
-</p>
+# Hi 👋, I'm Mohamed Sufyaan
 
-<h2 align="center">💻 Tech Stack</h2>
+### AI & Data Science Student | Software Developer
 
-<p align="center">
-  Python • Java • SQL • SQLite • Machine Learning
-</p>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Python+Developer;AI+%26+Machine+Learning+Enthusiast;Software+Developer;Building+Ideas+Into+Reality" />
 
-<h2 align="center">📊 GitHub Stats</h2>
+</div>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight" />
-</p>
+---
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=tokyonight" />
-</p>
+## 👨‍💻 About Me
 
-<h2 align="center">🌐 Connect With Me</h2>
+- 🎓 3rd Year B.Tech Artificial Intelligence & Data Science
+- 💻 Interested in Software Development and AI
+- 🐍 Working with Python and SQL
+- 🤖 Exploring Machine Learning and Deep Learning
+- 🚀 Building projects and learning new technologies
+- 🎯 Focused on becoming a better developer every day
 
-<p align="center">
-  <a href="https://linkedin.com/in/mohamed-sufyaan-497a3a3a1">
-    LinkedIn
-  </a>
-</p>
+---
+
+## 🛠️ Tech Stack
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=python,java,sqlite,mysql,html,css,js,git,github,vscode" />
+
+</div>
+
+---
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Sufyaan7386&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sufyaan7386&layout=compact&theme=tokyonight&hide_border=true" />
+
+</div>
+
+---
+
+## 🔥 Contribution Streak
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=Sufyaan7386&theme=tokyonight&hide_border=true" />
+
+</div>
+
+---
+
+## 🚀 Featured Projects
+
+<div align="center">
+
+<a href="https://github.com/Sufyaan7386?tab=repositories">
+  <img src="https://img.shields.io/badge/Explore-My_Repositories-00D9FF?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+</div>
+
+---
+
+## 🌐 Connect With Me
+
+<div align="center">
+
+<a href="https://linkedin.com/in/mohamed-sufyaan-497a3a3a1">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
+</a>
+
+<a href="https://github.com/Sufyaan7386">
+<img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github" />
+</a>
+
+</div>
+
+---
+
+<div align="center">
+
+### 💡 "Code. Learn. Build. Repeat."
+
+<img src="https://komarev.com/ghpvc/?username=Sufyaan7386&label=Profile%20Views&color=00D9FF&style=flat" />
+
+</div>
